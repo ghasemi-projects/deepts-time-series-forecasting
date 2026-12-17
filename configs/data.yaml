@@ -1,0 +1,7 @@
+dataset:
+  name: electricity_hourly
+  frequency: h
+
+split:
+  validation_start: "2014-01-01"
+  test_start: "2014-07-01"
