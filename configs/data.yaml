@@ -5,3 +5,14 @@ dataset:
 split:
   validation_start: "2014-01-01"
   test_start: "2014-07-01"
+
+window:
+  lookback: 168
+  horizon: 24
+  train_stride: 1
+  evaluation_stride: 24
+
+dataloader:
+  batch_size: 256
+  num_workers: 0
+  seed: 42  
